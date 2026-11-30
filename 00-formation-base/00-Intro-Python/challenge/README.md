@@ -82,7 +82,7 @@ Pour valider votre solution, vous pouvez utiliser les tests fournis dans le doss
 
 ```bash
 pytest -v
-```
+``` 
 
 Vous devriez voir un test passer avec succès :
 
